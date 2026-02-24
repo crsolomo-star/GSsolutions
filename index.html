@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="GS HR Solutions: HR and career development services — recruitment, policy development, coaching, and more." />
+<title>GS HR Solutions</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--brand-primary:#0b3d6b;
+--brand-dark:#062949;
+--brand-accent:#ffb703;
+--bg:#f4f6f8;
+--text:#333;
+--card:#fff;
+--muted:#6b7280;
+--radius:14px;
+--shadow:0 8px 24px rgba(0,0,0,.08);
+}
+
+html{scroll-behavior:smooth}
+body{
+margin:0;background:var(--bg);color:var(--text);
+font-family:Inter,system-ui;line-height:1.6;
+}
+
+h1,h2,h3{font-family:Poppins;margin:0 0 .5rem}
+.container{width:min(1100px,92%);margin:auto}
+
+/* NAV */
+.topbar{position:sticky;top:0;background:var(--brand-dark);z-index:50}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+
+.brand{display:flex;gap:.75rem;align-items:center;color:#fff;text-decoration:none}
+.logo{
+width:40px;height:40px;border-radius:10px;
+background:linear-gradient(135deg,var(--brand-primary),#145ea8);
+display:grid;place-items:center;color:#fff;font-weight:700
+}
+.tag{display:block;font-size:.8rem;color:#cbd5e1}
+
+.nav-links{display:flex;gap:1rem}
+.nav-links a{color:#fff;text-decoration:none;font-weight:600}
+
+.menu-btn{display:none}
+
+/* HERO */
+.hero{
+min-height:60vh;display:grid;place-items:center;text-align:center;
+color:#fff;background:#0c2747;padding:60px 0
+}
+.btn{
+background:var(--brand-accent);padding:.9rem 1.1rem;
+border-radius:12px;text-decoration:none;color:#111;font-weight:700
+}
+
+/* SECTIONS */
+section{padding:56px 0}
+.grid{display:grid;gap:16px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+.card{
+background:#fff;padding:20px;border-radius:14px;
+box-shadow:var(--shadow)
+}
+
+/* FORM */
+form{background:#fff;padding:20px;border-radius:14px;box-shadow:var(--shadow)}
+input,textarea,select{
+width:100%;padding:.85rem;border-radius:10px;border:1px solid #ccc;margin-bottom:12px
+}
+
+footer{background:var(--brand-primary);color:#fff;text-align:center;padding:20px}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="topbar">
+<div class="container nav">
+
+<a href="#" class="brand">
+<span class="logo">GS</span>
+<span>
+GS HR Solutions
+<small class="tag">Excel from Protégé to Human Resource Master</small>
+</span>
+</a>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#vision">Vision</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+<div class="container">
+<h1>GS HR Solutions</h1>
+<p>We provide recruitment, policy, coaching, and HR solutions that help businesses grow and individuals thrive.</p>
+<br>
+<a href="#contact" class="btn">Get Started</a>
+</div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<h2>About Us</h2>
+<p>GS HR Solutions provides customized HR and career development services designed to help businesses grow and individuals succeed.</p>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+<h2>Our Services</h2>
+
+<div class="grid">
+<div class="card"><h3>CV Writing</h3><p>Professional CV and application support.</p></div>
+<div class="card"><h3>Career Coaching</h3><p>Guidance and career development planning.</p></div>
+<div class="card"><h3>Recruitment</h3><p>End-to-end hiring support.</p></div>
+<div class="card"><h3>Training</h3><p>Workplace training programs.</p></div>
+<div class="card"><h3>Employee Wellness</h3><p>Improve engagement and wellbeing.</p></div>
+<div class="card"><h3>HR Policy Development</h3><p>Compliant HR policies.</p></div>
+</div>
+
+</div>
+</section>
+
+<!-- VISION -->
+<section id="vision">
+<div class="container">
+<h2>Our Vision</h2>
+<p>To transform businesses and individuals into structured, compliant and high-performing contributors.</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2>Contact Us</h2>
+
+<form action="https://formsubmit.co/gaenor.griffiths@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="GS HR Solutions — New enquiry">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Message</label>
+<textarea name="message" required></textarea>
+
+<button class="btn" type="submit">Send</button>
+</form>
+
+<p>Or email: <a href="mailto:gaenor.griffiths@gmail.com">gaenor.griffiths@gmail.com</a></p>
+
+</div>
+</section>
+
+<footer>
+<p>GS HR Solutions © 2026</p>
+</footer>
+
+</body>
+</html>
